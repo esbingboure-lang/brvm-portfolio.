@@ -1,0 +1,57 @@
+BRVM PORTFOLIO MANAGER — VERSION 0.2 BIS
+==========================================
+
+CONTENU DU ZIP
+- index.html : application complète.
+- manifest.webmanifest : configuration de l'application installable.
+- sw.js : cache hors ligne et mise à jour du service worker.
+- icon.svg : icône de l'application.
+
+CE QUE CONTIENT CETTE VERSION
+Cette version reprend l'application 0.2 fournie et conserve les fonctions cumulées
+de la première version ainsi que les ajouts de la 0.2 :
+- portefeuille et valorisation des positions ;
+- achats, ventes, dividendes, dépôts, retraits et frais ;
+- frais et taxes séparés, date de règlement facultative ;
+- saisie manuelle des cours ;
+- fractionnements et attributions gratuites ;
+- import CSV, Excel et extraction de PDF texte avec aperçu ;
+- sauvegarde JSON et export CSV ;
+- tableaux de bord, dividendes et analyse.
+
+REDÉMARRAGE PROPRE
+Cette archive utilise une base locale distincte :
+brvm_portfolio_db_v02bis
+
+Elle démarre donc avec un portefeuille vide et ne modifie pas la base de données
+utilisée par les anciens tests. Les anciennes données ne sont pas supprimées.
+Si tu souhaites récupérer des données, exporte d'abord une sauvegarde JSON depuis
+l'ancienne application et conserve-la séparément.
+
+DÉPLOIEMENT SUR GITHUB PAGES
+1. Décompresse ce ZIP sur ton téléphone ou ton ordinateur.
+2. Ouvre le dépôt GitHub dans lequel tu veux publier cette nouvelle version.
+3. Pour éviter toute confusion, crée un dossier nommé test-v02-bis.
+4. Entre dans ce dossier puis utilise « Ajouter un fichier » / « Téléverser des fichiers ».
+5. Sélectionne les QUATRE fichiers de l'archive et téléverse-les ensemble.
+6. Valide le commit.
+7. Dans Settings > Pages, vérifie que GitHub Pages publie depuis la branche principale
+   et depuis la racine du dépôt (ou adapte la source si tu publies volontairement
+   depuis un dossier).
+8. Ouvre l'adresse Pages correspondant au dossier/projet et actualise la page.
+
+IMPORTANT
+- Les fichiers doivent être au même niveau : index.html, manifest.webmanifest,
+  sw.js et icon.svg.
+- Ne crée pas un fichier texte nommé index.html : téléverse le vrai fichier fourni.
+- Les données sont stockées localement dans le navigateur de l'appareil.
+- Fais une sauvegarde JSON régulière.
+- Les cours ne sont pas récupérés automatiquement en direct.
+- L'import PDF est expérimental et ne lit pas les PDF scannés par OCR.
+- Les bibliothèques d'import PDF/Excel nécessitent une connexion Internet.
+- Vérifie les opérations importées avant de les valider.
+- Teste les calculs avec des données fictives avant d'utiliser l'application pour
+  suivre des décisions financières réelles.
+
+Cette archive fournit les fichiers du site. Elle ne publie pas elle-même le site
+sur GitHub : le téléversement et la validation du commit restent à effectuer.

@@ -1,0 +1,17 @@
+{
+  "name": "BRVM Portfolio Manager — Test 0.2 bis",
+  "short_name": "BRVM Portfolio",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f5f8",
+  "theme_color": "#10243a",
+  "description": "Version de redémarrage propre de l'application personnelle de gestion de portefeuille BRVM.",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
